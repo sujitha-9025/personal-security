@@ -1,0 +1,6 @@
+com/examly/springapp/SpringappApplication.class
+com/examly/springapp/model/Department.class
+com/examly/springapp/model/InterviewFeedback.class
+com/examly/springapp/model/User.class
+com/examly/springapp/model/JobApplication.class
+com/examly/springapp/model/JobPosition.class
